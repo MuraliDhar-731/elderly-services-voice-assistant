@@ -1,0 +1,11 @@
+[
+ {"id":"housing","title":"Housing assistance","keywords":"housing rent apartment shelter eviction homeless utility","answer":"A local aging-services navigator can explain housing and rental-assistance programs and direct you to application resources."},
+ {"id":"food","title":"Nutrition assistance","keywords":"food meals groceries hunger nutrition hungry meal eat","answer":"An aging-services navigator can explain meal delivery, community dining and food assistance options."},
+ {"id":"transportation","title":"Transportation","keywords":"transportation transport ride rides bus mobility wheelchair travel","answer":"Ask a local aging-services navigator about accessible rides, community transit and transportation to appointments."},
+ {"id":"wellness","title":"Health and wellness","keywords":"health wellness exercise fitness social activities fall prevention","answer":"An aging-services navigator can share information about community wellness programs and activities. For medical advice, contact a qualified clinician."},
+ {"id":"insurance","title":"Health insurance counseling","keywords":"insurance medicare medicaid benefits coverage","answer":"Ask about independent health insurance counseling resources. A qualified counselor can help explain coverage options."},
+ {"id":"employment","title":"Senior employment","keywords":"employment job work training career","answer":"A navigator can explain senior employment and skills-training resources."},
+ {"id":"caregiving","title":"Caregiver support","keywords":"caregiver caregiving respite dementia family care","answer":"Ask about caregiver education, respite resources and support groups."},
+ {"id":"protection","title":"Elder protection","keywords":"abuse neglect exploitation unsafe emergency safety protection","answer":"If someone is in immediate danger, contact emergency services. A qualified local elder-protection service can explain reporting and support options."},
+ {"id":"legal","title":"Elder law","keywords":"legal law attorney lawyer rights estate fraud","answer":"Ask a navigator for referrals to qualified elder-law and legal-aid resources; the assistant does not provide legal advice."}
+]
